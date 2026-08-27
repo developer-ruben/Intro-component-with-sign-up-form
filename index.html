@@ -42,47 +42,73 @@
             </span>
             <form action="#" class="form" id="form">
               <div class="form__group">
+                <label class="sr-only" for="first-name">First Name</label>
+
                 <input
                   class="form__input"
                   type="text"
                   name="first-name"
                   id="first-name"
                   placeholder="First Name"
+                  required
+                  aria-describedby="first-name-error"
                 />
-                <p class="form__error">First Name cannot be empty</p>
+                <p class="form__error" id="first-name-error">
+                  First Name cannot be empty
+                </p>
               </div>
               <div class="form__group">
+                <label class="sr-only" for="last-name">Last Name</label>
+
                 <input
                   class="form__input"
                   type="text"
                   name="last-name"
                   id="last-name"
                   placeholder="Last Name"
+                  required
+                  aria-describedby="last-name-error"
                 />
-                <p class="form__error">Last Name cannot be empty</p>
+                <p class="form__error" id="last-name-error">
+                  Last Name cannot be empty
+                </p>
               </div>
               <div class="form__group">
+                <label class="sr-only" for="email">Email</label>
+
                 <input
                   class="form__input"
                   type="text"
                   name="email"
                   id="email"
                   placeholder="Email Address"
+                  required
+                  aria-describedby="email-error"
                 />
-                <p class="form__error">Looks like this is not an email</p>
+                <p class="form__error" id="email-error">
+                  Looks like this is not an email
+                </p>
               </div>
               <div class="form__group">
+                <label class="sr-only" for="password">Password</label>
+
                 <input
                   class="form__input"
                   type="password"
                   name="password"
                   id="password"
                   placeholder="Password"
+                  required
+                  aria-describedby="password-error"
                 />
-                <p class="form__error">Password cannot be empty</p>
+                <p class="form__error" id="password-error">
+                  Password cannot be empty
+                </p>
               </div>
               <div class="form__bottom">
-                <button class="form__button">Claim your free trial</button>
+                <button class="form__button" type="submit">
+                  Claim your free trial
+                </button>
                 <p class="form__text">
                   By clicking the button, you are agreeing to our
                   <a class="form__link" href="#">Terms and Services</a>
